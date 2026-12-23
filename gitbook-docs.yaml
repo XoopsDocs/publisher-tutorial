@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS Publisher Tutorial
+  structure:
+    - type: space
+      key: space-publisher-tutorial
+      title: XOOPS Publisher Tutorial
+      path: publisher-tutorial
+      default: true
+      content:
+        directory: ./
